@@ -1304,7 +1304,7 @@ SUBMISSION ACTIVITY
     y="0"
     width="14"
     height="14"
-    fill="#151515"
+    fill="#3A3A3A"
 />
 
 <rect
@@ -1320,7 +1320,7 @@ SUBMISSION ACTIVITY
     y="38"
     width="14"
     height="14"
-    fill="#151515"
+    fill="#3A3A3A"
 />
 
 <rect
@@ -1328,7 +1328,7 @@ SUBMISSION ACTIVITY
     y="57"
     width="14"
     height="14"
-    fill="#151515"
+    fill="#3A3A3A"
 />
 
 <rect
@@ -1336,7 +1336,7 @@ SUBMISSION ACTIVITY
     y="76"
     width="14"
     height="14"
-    fill="#151515"
+    fill="#777777"
 />
 
 <rect
@@ -1344,7 +1344,7 @@ SUBMISSION ACTIVITY
     y="95"
     width="14"
     height="14"
-    fill="#151515"
+    fill="#3A3A3A"
 />
 
 <rect
@@ -1352,7 +1352,7 @@ SUBMISSION ACTIVITY
     y="114"
     width="14"
     height="14"
-    fill="#151515"
+    fill="#3A3A3A"
 />
 
 <rect
@@ -1360,7 +1360,7 @@ SUBMISSION ACTIVITY
     y="0"
     width="14"
     height="14"
-    fill="#3A3A3A"
+    fill="#151515"
 />
 
 <rect
@@ -1376,7 +1376,7 @@ SUBMISSION ACTIVITY
     y="38"
     width="14"
     height="14"
-    fill="#3A3A3A"
+    fill="#151515"
 />
 
 <rect
@@ -1384,7 +1384,7 @@ SUBMISSION ACTIVITY
     y="57"
     width="14"
     height="14"
-    fill="#3A3A3A"
+    fill="#151515"
 />
 
 <rect
@@ -1392,7 +1392,7 @@ SUBMISSION ACTIVITY
     y="76"
     width="14"
     height="14"
-    fill="#777777"
+    fill="#151515"
 />
 
 <rect
@@ -1400,7 +1400,7 @@ SUBMISSION ACTIVITY
     y="95"
     width="14"
     height="14"
-    fill="#3A3A3A"
+    fill="#151515"
 />
 
 <rect
@@ -1408,7 +1408,7 @@ SUBMISSION ACTIVITY
     y="114"
     width="14"
     height="14"
-    fill="#3A3A3A"
+    fill="#151515"
 />
 
 <rect
@@ -1424,7 +1424,7 @@ SUBMISSION ACTIVITY
     y="19"
     width="14"
     height="14"
-    fill="#151515"
+    fill="#3A3A3A"
 />
 
 <rect
@@ -1512,7 +1512,7 @@ SUBMISSION ACTIVITY
     y="95"
     width="14"
     height="14"
-    fill="#151515"
+    fill="#3A3A3A"
 />
 
 <rect
@@ -1520,67 +1520,11 @@ SUBMISSION ACTIVITY
     y="114"
     width="14"
     height="14"
-    fill="#151515"
-/>
-
-<rect
-    x="456"
-    y="0"
-    width="14"
-    height="14"
-    fill="#151515"
-/>
-
-<rect
-    x="456"
-    y="19"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="456"
-    y="38"
-    width="14"
-    height="14"
-    fill="#151515"
-/>
-
-<rect
-    x="456"
-    y="57"
-    width="14"
-    height="14"
-    fill="#151515"
-/>
-
-<rect
-    x="456"
-    y="76"
-    width="14"
-    height="14"
-    fill="#151515"
-/>
-
-<rect
-    x="456"
-    y="95"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="456"
-    y="114"
-    width="14"
-    height="14"
     fill="#777777"
 />
 
 <rect
-    x="475"
+    x="456"
     y="0"
     width="14"
     height="14"
@@ -1588,7 +1532,7 @@ SUBMISSION ACTIVITY
 />
 
 <rect
-    x="475"
+    x="456"
     y="19"
     width="14"
     height="14"
@@ -1596,7 +1540,7 @@ SUBMISSION ACTIVITY
 />
 
 <rect
-    x="475"
+    x="456"
     y="38"
     width="14"
     height="14"
@@ -1604,7 +1548,7 @@ SUBMISSION ACTIVITY
 />
 
 <rect
-    x="475"
+    x="456"
     y="57"
     width="14"
     height="14"
@@ -1612,7 +1556,7 @@ SUBMISSION ACTIVITY
 />
 
 <rect
-    x="475"
+    x="456"
     y="76"
     width="14"
     height="14"
@@ -1620,7 +1564,7 @@ SUBMISSION ACTIVITY
 />
 
 <rect
-    x="475"
+    x="456"
     y="95"
     width="14"
     height="14"
@@ -1628,7 +1572,7 @@ SUBMISSION ACTIVITY
 />
 
 <rect
-    x="475"
+    x="456"
     y="114"
     width="14"
     height="14"
@@ -1636,7 +1580,7 @@ SUBMISSION ACTIVITY
 />
 
 <rect
-    x="494"
+    x="475"
     y="0"
     width="14"
     height="14"
@@ -1644,7 +1588,7 @@ SUBMISSION ACTIVITY
 />
 
 <rect
-    x="494"
+    x="475"
     y="19"
     width="14"
     height="14"
@@ -1652,7 +1596,7 @@ SUBMISSION ACTIVITY
 />
 
 <rect
-    x="494"
+    x="475"
     y="38"
     width="14"
     height="14"
@@ -1660,7 +1604,7 @@ SUBMISSION ACTIVITY
 />
 
 <rect
-    x="494"
+    x="475"
     y="57"
     width="14"
     height="14"
@@ -1668,7 +1612,7 @@ SUBMISSION ACTIVITY
 />
 
 <rect
-    x="494"
+    x="475"
     y="76"
     width="14"
     height="14"
@@ -1676,7 +1620,7 @@ SUBMISSION ACTIVITY
 />
 
 <rect
-    x="494"
+    x="475"
     y="95"
     width="14"
     height="14"
@@ -1684,6 +1628,62 @@ SUBMISSION ACTIVITY
 />
 
 <rect
+    x="475"
+    y="114"
+    width="14"
+    height="14"
+    fill="#151515"
+/>
+
+<rect
+    x="494"
+    y="0"
+    width="14"
+    height="14"
+    fill="#151515"
+/>
+
+<rect
+    x="494"
+    y="19"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="494"
+    y="38"
+    width="14"
+    height="14"
+    fill="#151515"
+/>
+
+<rect
+    x="494"
+    y="57"
+    width="14"
+    height="14"
+    fill="#151515"
+/>
+
+<rect
+    x="494"
+    y="76"
+    width="14"
+    height="14"
+    fill="#151515"
+/>
+
+<rect
+    x="494"
+    y="95"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
     x="494"
     y="114"
     width="14"
@@ -1712,7 +1712,7 @@ SUBMISSION ACTIVITY
     y="38"
     width="14"
     height="14"
-    fill="#151515"
+    fill="#3A3A3A"
 />
 
 <rect
@@ -1736,7 +1736,7 @@ SUBMISSION ACTIVITY
     y="95"
     width="14"
     height="14"
-    fill="#3A3A3A"
+    fill="#151515"
 />
 
 <rect
@@ -1768,67 +1768,11 @@ SUBMISSION ACTIVITY
     y="38"
     width="14"
     height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="532"
-    y="57"
-    width="14"
-    height="14"
     fill="#151515"
 />
 
 <rect
     x="532"
-    y="76"
-    width="14"
-    height="14"
-    fill="#151515"
-/>
-
-<rect
-    x="532"
-    y="95"
-    width="14"
-    height="14"
-    fill="#151515"
-/>
-
-<rect
-    x="532"
-    y="114"
-    width="14"
-    height="14"
-    fill="#151515"
-/>
-
-<rect
-    x="551"
-    y="0"
-    width="14"
-    height="14"
-    fill="#151515"
-/>
-
-<rect
-    x="551"
-    y="19"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="551"
-    y="38"
-    width="14"
-    height="14"
-    fill="#151515"
-/>
-
-<rect
-    x="551"
     y="57"
     width="14"
     height="14"
@@ -1836,11 +1780,67 @@ SUBMISSION ACTIVITY
 />
 
 <rect
-    x="551"
+    x="532"
     y="76"
     width="14"
     height="14"
     fill="#151515"
+/>
+
+<rect
+    x="532"
+    y="95"
+    width="14"
+    height="14"
+    fill="#151515"
+/>
+
+<rect
+    x="532"
+    y="114"
+    width="14"
+    height="14"
+    fill="#151515"
+/>
+
+<rect
+    x="551"
+    y="0"
+    width="14"
+    height="14"
+    fill="#151515"
+/>
+
+<rect
+    x="551"
+    y="19"
+    width="14"
+    height="14"
+    fill="#151515"
+/>
+
+<rect
+    x="551"
+    y="38"
+    width="14"
+    height="14"
+    fill="#151515"
+/>
+
+<rect
+    x="551"
+    y="57"
+    width="14"
+    height="14"
+    fill="#151515"
+/>
+
+<rect
+    x="551"
+    y="76"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
 />
 
 <rect
@@ -1896,67 +1896,11 @@ SUBMISSION ACTIVITY
     y="76"
     width="14"
     height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="570"
-    y="95"
-    width="14"
-    height="14"
     fill="#151515"
 />
 
 <rect
     x="570"
-    y="114"
-    width="14"
-    height="14"
-    fill="#151515"
-/>
-
-<rect
-    x="589"
-    y="0"
-    width="14"
-    height="14"
-    fill="#151515"
-/>
-
-<rect
-    x="589"
-    y="19"
-    width="14"
-    height="14"
-    fill="#151515"
-/>
-
-<rect
-    x="589"
-    y="38"
-    width="14"
-    height="14"
-    fill="#151515"
-/>
-
-<rect
-    x="589"
-    y="57"
-    width="14"
-    height="14"
-    fill="#151515"
-/>
-
-<rect
-    x="589"
-    y="76"
-    width="14"
-    height="14"
-    fill="#151515"
-/>
-
-<rect
-    x="589"
     y="95"
     width="14"
     height="14"
@@ -1964,7 +1908,7 @@ SUBMISSION ACTIVITY
 />
 
 <rect
-    x="589"
+    x="570"
     y="114"
     width="14"
     height="14"
@@ -1972,7 +1916,7 @@ SUBMISSION ACTIVITY
 />
 
 <rect
-    x="608"
+    x="589"
     y="0"
     width="14"
     height="14"
@@ -1980,7 +1924,7 @@ SUBMISSION ACTIVITY
 />
 
 <rect
-    x="608"
+    x="589"
     y="19"
     width="14"
     height="14"
@@ -1988,7 +1932,7 @@ SUBMISSION ACTIVITY
 />
 
 <rect
-    x="608"
+    x="589"
     y="38"
     width="14"
     height="14"
@@ -1996,7 +1940,7 @@ SUBMISSION ACTIVITY
 />
 
 <rect
-    x="608"
+    x="589"
     y="57"
     width="14"
     height="14"
@@ -2004,7 +1948,7 @@ SUBMISSION ACTIVITY
 />
 
 <rect
-    x="608"
+    x="589"
     y="76"
     width="14"
     height="14"
@@ -2012,11 +1956,67 @@ SUBMISSION ACTIVITY
 />
 
 <rect
+    x="589"
+    y="95"
+    width="14"
+    height="14"
+    fill="#777777"
+/>
+
+<rect
+    x="589"
+    y="114"
+    width="14"
+    height="14"
+    fill="#151515"
+/>
+
+<rect
+    x="608"
+    y="0"
+    width="14"
+    height="14"
+    fill="#151515"
+/>
+
+<rect
+    x="608"
+    y="19"
+    width="14"
+    height="14"
+    fill="#151515"
+/>
+
+<rect
+    x="608"
+    y="38"
+    width="14"
+    height="14"
+    fill="#151515"
+/>
+
+<rect
+    x="608"
+    y="57"
+    width="14"
+    height="14"
+    fill="#FFFFFF"
+/>
+
+<rect
+    x="608"
+    y="76"
+    width="14"
+    height="14"
+    fill="#151515"
+/>
+
+<rect
     x="608"
     y="95"
     width="14"
     height="14"
-    fill="#777777"
+    fill="#FFFFFF"
 />
 
 <rect
@@ -2024,36 +2024,12 @@ SUBMISSION ACTIVITY
     y="114"
     width="14"
     height="14"
-    fill="#151515"
+    fill="#FFFFFF"
 />
 
 <rect
     x="627"
     y="0"
-    width="14"
-    height="14"
-    fill="#151515"
-/>
-
-<rect
-    x="627"
-    y="19"
-    width="14"
-    height="14"
-    fill="#151515"
-/>
-
-<rect
-    x="627"
-    y="38"
-    width="14"
-    height="14"
-    fill="#151515"
-/>
-
-<rect
-    x="627"
-    y="57"
     width="14"
     height="14"
     fill="#FFFFFF"
@@ -2061,6 +2037,422 @@ SUBMISSION ACTIVITY
 
 <rect
     x="627"
+    y="19"
+    width="14"
+    height="14"
+    fill="#777777"
+/>
+
+<rect
+    x="627"
+    y="38"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="627"
+    y="57"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="627"
+    y="76"
+    width="14"
+    height="14"
+    fill="#777777"
+/>
+
+<rect
+    x="627"
+    y="95"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="627"
+    y="114"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="646"
+    y="0"
+    width="14"
+    height="14"
+    fill="#777777"
+/>
+
+<rect
+    x="646"
+    y="19"
+    width="14"
+    height="14"
+    fill="#777777"
+/>
+
+<rect
+    x="646"
+    y="38"
+    width="14"
+    height="14"
+    fill="#777777"
+/>
+
+<rect
+    x="646"
+    y="57"
+    width="14"
+    height="14"
+    fill="#777777"
+/>
+
+<rect
+    x="646"
+    y="76"
+    width="14"
+    height="14"
+    fill="#777777"
+/>
+
+<rect
+    x="646"
+    y="95"
+    width="14"
+    height="14"
+    fill="#777777"
+/>
+
+<rect
+    x="646"
+    y="114"
+    width="14"
+    height="14"
+    fill="#777777"
+/>
+
+<rect
+    x="665"
+    y="0"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="665"
+    y="19"
+    width="14"
+    height="14"
+    fill="#777777"
+/>
+
+<rect
+    x="665"
+    y="38"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="665"
+    y="57"
+    width="14"
+    height="14"
+    fill="#777777"
+/>
+
+<rect
+    x="665"
+    y="76"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="665"
+    y="95"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="665"
+    y="114"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="684"
+    y="0"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="684"
+    y="19"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="684"
+    y="38"
+    width="14"
+    height="14"
+    fill="#777777"
+/>
+
+<rect
+    x="684"
+    y="57"
+    width="14"
+    height="14"
+    fill="#777777"
+/>
+
+<rect
+    x="684"
+    y="76"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="684"
+    y="95"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="684"
+    y="114"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="703"
+    y="0"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="703"
+    y="19"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="703"
+    y="38"
+    width="14"
+    height="14"
+    fill="#FFFFFF"
+/>
+
+<rect
+    x="703"
+    y="57"
+    width="14"
+    height="14"
+    fill="#777777"
+/>
+
+<rect
+    x="703"
+    y="76"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="703"
+    y="95"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="703"
+    y="114"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="722"
+    y="0"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="722"
+    y="19"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="722"
+    y="38"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="722"
+    y="57"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="722"
+    y="76"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="722"
+    y="95"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="722"
+    y="114"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="741"
+    y="0"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="741"
+    y="19"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="741"
+    y="38"
+    width="14"
+    height="14"
+    fill="#777777"
+/>
+
+<rect
+    x="741"
+    y="57"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="741"
+    y="76"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="741"
+    y="95"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="741"
+    y="114"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="760"
+    y="0"
+    width="14"
+    height="14"
+    fill="#151515"
+/>
+
+<rect
+    x="760"
+    y="19"
+    width="14"
+    height="14"
+    fill="#3A3A3A"
+/>
+
+<rect
+    x="760"
+    y="38"
+    width="14"
+    height="14"
+    fill="#151515"
+/>
+
+<rect
+    x="760"
+    y="57"
+    width="14"
+    height="14"
+    fill="#151515"
+/>
+
+<rect
+    x="760"
     y="76"
     width="14"
     height="14"
@@ -2068,403 +2460,11 @@ SUBMISSION ACTIVITY
 />
 
 <rect
-    x="627"
-    y="95"
-    width="14"
-    height="14"
-    fill="#FFFFFF"
-/>
-
-<rect
-    x="627"
-    y="114"
-    width="14"
-    height="14"
-    fill="#FFFFFF"
-/>
-
-<rect
-    x="646"
-    y="0"
-    width="14"
-    height="14"
-    fill="#FFFFFF"
-/>
-
-<rect
-    x="646"
-    y="19"
-    width="14"
-    height="14"
-    fill="#777777"
-/>
-
-<rect
-    x="646"
-    y="38"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="646"
-    y="57"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="646"
-    y="76"
-    width="14"
-    height="14"
-    fill="#777777"
-/>
-
-<rect
-    x="646"
-    y="95"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="646"
-    y="114"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="665"
-    y="0"
-    width="14"
-    height="14"
-    fill="#777777"
-/>
-
-<rect
-    x="665"
-    y="19"
-    width="14"
-    height="14"
-    fill="#777777"
-/>
-
-<rect
-    x="665"
-    y="38"
-    width="14"
-    height="14"
-    fill="#777777"
-/>
-
-<rect
-    x="665"
-    y="57"
-    width="14"
-    height="14"
-    fill="#777777"
-/>
-
-<rect
-    x="665"
-    y="76"
-    width="14"
-    height="14"
-    fill="#777777"
-/>
-
-<rect
-    x="665"
-    y="95"
-    width="14"
-    height="14"
-    fill="#777777"
-/>
-
-<rect
-    x="665"
-    y="114"
-    width="14"
-    height="14"
-    fill="#777777"
-/>
-
-<rect
-    x="684"
-    y="0"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="684"
-    y="19"
-    width="14"
-    height="14"
-    fill="#777777"
-/>
-
-<rect
-    x="684"
-    y="38"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="684"
-    y="57"
-    width="14"
-    height="14"
-    fill="#777777"
-/>
-
-<rect
-    x="684"
-    y="76"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="684"
-    y="95"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="684"
-    y="114"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="703"
-    y="0"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="703"
-    y="19"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="703"
-    y="38"
-    width="14"
-    height="14"
-    fill="#777777"
-/>
-
-<rect
-    x="703"
-    y="57"
-    width="14"
-    height="14"
-    fill="#777777"
-/>
-
-<rect
-    x="703"
-    y="76"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="703"
-    y="95"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="703"
-    y="114"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="722"
-    y="0"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="722"
-    y="19"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="722"
-    y="38"
-    width="14"
-    height="14"
-    fill="#FFFFFF"
-/>
-
-<rect
-    x="722"
-    y="57"
-    width="14"
-    height="14"
-    fill="#777777"
-/>
-
-<rect
-    x="722"
-    y="76"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="722"
-    y="95"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="722"
-    y="114"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="741"
-    y="0"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="741"
-    y="19"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="741"
-    y="38"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="741"
-    y="57"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="741"
-    y="76"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="741"
-    y="95"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="741"
-    y="114"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="760"
-    y="0"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="760"
-    y="19"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="760"
-    y="38"
-    width="14"
-    height="14"
-    fill="#777777"
-/>
-
-<rect
-    x="760"
-    y="57"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
-    x="760"
-    y="76"
-    width="14"
-    height="14"
-    fill="#3A3A3A"
-/>
-
-<rect
     x="760"
     y="95"
     width="14"
     height="14"
-    fill="#3A3A3A"
+    fill="#151515"
 />
 
 <rect
@@ -2472,7 +2472,7 @@ SUBMISSION ACTIVITY
     y="114"
     width="14"
     height="14"
-    fill="#3A3A3A"
+    fill="#151515"
 />
 
 <rect
@@ -2488,7 +2488,7 @@ SUBMISSION ACTIVITY
     y="19"
     width="14"
     height="14"
-    fill="#3A3A3A"
+    fill="#151515"
 />
 
 <rect
@@ -2544,7 +2544,7 @@ SUBMISSION ACTIVITY
     y="19"
     width="14"
     height="14"
-    fill="#151515"
+    fill="#777777"
 />
 
 <rect
@@ -2600,7 +2600,7 @@ SUBMISSION ACTIVITY
     y="19"
     width="14"
     height="14"
-    fill="#777777"
+    fill="#151515"
 />
 
 <rect
@@ -2688,7 +2688,7 @@ SUBMISSION ACTIVITY
     y="95"
     width="14"
     height="14"
-    fill="#151515"
+    fill="#3A3A3A"
 />
 
 <rect
@@ -2744,7 +2744,7 @@ SUBMISSION ACTIVITY
     y="95"
     width="14"
     height="14"
-    fill="#3A3A3A"
+    fill="#151515"
 />
 
 <rect
@@ -2848,7 +2848,7 @@ SUBMISSION ACTIVITY
     y="76"
     width="14"
     height="14"
-    fill="#151515"
+    fill="#3A3A3A"
 />
 
 <rect
@@ -2856,7 +2856,7 @@ SUBMISSION ACTIVITY
     y="95"
     width="14"
     height="14"
-    fill="#151515"
+    fill="#777777"
 />
 
 <rect
@@ -2904,7 +2904,7 @@ SUBMISSION ACTIVITY
     y="76"
     width="14"
     height="14"
-    fill="#3A3A3A"
+    fill="#151515"
 />
 
 <rect
@@ -2912,7 +2912,7 @@ SUBMISSION ACTIVITY
     y="95"
     width="14"
     height="14"
-    fill="#777777"
+    fill="#151515"
 />
 
 <rect
@@ -2992,7 +2992,7 @@ SUBMISSION ACTIVITY
     y="19"
     width="14"
     height="14"
-    fill="#151515"
+    fill="#777777"
 />
 
 <rect
@@ -3000,7 +3000,7 @@ SUBMISSION ACTIVITY
     y="38"
     width="14"
     height="14"
-    fill="#151515"
+    fill="#3A3A3A"
 />
 
 <rect
@@ -3008,7 +3008,7 @@ SUBMISSION ACTIVITY
     y="57"
     width="14"
     height="14"
-    fill="#151515"
+    fill="#3A3A3A"
 />
 
 <rect
@@ -3016,7 +3016,7 @@ SUBMISSION ACTIVITY
     y="76"
     width="14"
     height="14"
-    fill="#151515"
+    fill="#3A3A3A"
 />
 
 <rect
@@ -3024,7 +3024,7 @@ SUBMISSION ACTIVITY
     y="95"
     width="14"
     height="14"
-    fill="#151515"
+    fill="#777777"
 />
 
 <rect
@@ -3032,7 +3032,7 @@ SUBMISSION ACTIVITY
     y="114"
     width="14"
     height="14"
-    fill="#151515"
+    fill="#777777"
 />
 
 <rect
@@ -3048,7 +3048,7 @@ SUBMISSION ACTIVITY
     y="19"
     width="14"
     height="14"
-    fill="#777777"
+    fill="#151515"
 />
 
 <rect
@@ -3056,7 +3056,7 @@ SUBMISSION ACTIVITY
     y="38"
     width="14"
     height="14"
-    fill="#3A3A3A"
+    fill="#151515"
 />
 
 <rect
@@ -3064,7 +3064,7 @@ SUBMISSION ACTIVITY
     y="57"
     width="14"
     height="14"
-    fill="#3A3A3A"
+    fill="#151515"
 />
 
 <rect
@@ -3072,7 +3072,7 @@ SUBMISSION ACTIVITY
     y="76"
     width="14"
     height="14"
-    fill="#3A3A3A"
+    fill="#151515"
 />
 
 <rect
@@ -3080,7 +3080,7 @@ SUBMISSION ACTIVITY
     y="95"
     width="14"
     height="14"
-    fill="#777777"
+    fill="#151515"
 />
 
 <rect
@@ -3088,60 +3088,12 @@ SUBMISSION ACTIVITY
     y="114"
     width="14"
     height="14"
-    fill="#777777"
+    fill="#151515"
 />
 
 <rect
     x="988"
     y="0"
-    width="14"
-    height="14"
-    fill="#151515"
-/>
-
-<rect
-    x="988"
-    y="19"
-    width="14"
-    height="14"
-    fill="#151515"
-/>
-
-<rect
-    x="988"
-    y="38"
-    width="14"
-    height="14"
-    fill="#151515"
-/>
-
-<rect
-    x="988"
-    y="57"
-    width="14"
-    height="14"
-    fill="#151515"
-/>
-
-<rect
-    x="988"
-    y="76"
-    width="14"
-    height="14"
-    fill="#151515"
-/>
-
-<rect
-    x="988"
-    y="95"
-    width="14"
-    height="14"
-    fill="#151515"
-/>
-
-<rect
-    x="988"
-    y="114"
     width="14"
     height="14"
     fill="#151515"
